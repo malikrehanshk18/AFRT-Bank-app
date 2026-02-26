@@ -1,0 +1,16 @@
+2026-02-26T15:11:07.154Z [console][warn] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+2026-02-26T15:12:19.653Z [network][POST 0] /api/login
+  request: {"identifier":"rrrrr","password":"99"}
+  response: Request failed: Failed to fetch
+2026-02-26T15:12:49.385Z [network][POST 0] /api/login
+  request: {"identifier":"ttttt","password":"99"}
+  response: Request failed: Failed to fetch
+2026-02-26T15:13:34.629Z [network][POST 0] /api/signup
+  request: {"name":"mmmmm","email":"mmmmm@gamil.com","mobile":"9999999999","password":"999"}
+  response: Request failed: Failed to fetch
+2026-02-26T15:14:05.445Z [network][POST 0] /api/signup
+  request: {"name":"mmmmm","email":"mmmmm@gamil.com","mobile":"9999999999","password":"999"}
+  response: Request failed: Failed to fetch
+2026-02-26T15:14:24.534Z [network][POST 0] /api/signup
+  request: {"name":"mmmmm","email":"mmmmm@gamil.com","mobile":"9999999999","password":"999"}
+  response: Request failed: Failed to fetch
